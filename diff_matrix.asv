@@ -1,0 +1,14 @@
+function deltax = diff_matrix(x) 
+    % Diff_matrix is the function used in the subtraction each other of the
+    % elemen form the array, x is the variable containing some data 
+
+n = length(x);
+deltax = zeros(n-1,n-1);
+
+for i=1:n
+    for j=1:n
+       deltax (i,j)=x(i)-x(j);
+    end
+end
+didetax
+end
